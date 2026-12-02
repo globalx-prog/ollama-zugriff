@@ -2,7 +2,10 @@
 
 > **Hardware-Basis:** AMD Radeon PRO W7800 (48 GB VRAM, Netto **~45,0 GiB** nutzbar) | 64 GB System-RAM | ROCm 6.4 nativ | Ubuntu Linux  
 > **Architektur:** Open WebUI (Docker, Port 3000) ⇄ ComfyUI nativ (Port 8188) ⇄ Ollama nativ (Port 11434)  
-> **Stand:** Oktober 2026
+> **Stand:** Oktober 2026 (Update 02.12.2026 siehe unten)
+
+> [!IMPORTANT]
+> **Update 02.12.2026:** Installiert sind aktuell nur `Juggernaut-XL_v9` (Checkpoint) und `FLUX.2 [dev]`; FLUX.1, SD3.5 und SDXL-Base sind gelöscht. Die Modellnamen `artemis-31b`, `qwen3-coder` und `qwen3.8-27b-q4` in den Tabellen unten sind überholt. Aktuelle LLM-Kombinationen (z. B. `qwen3.8-27b-daily` ~34 GB + Juggernaut ~7,5 GB), Autostart-Lücke bei ComfyUI und Parallelbetrieb mit OpenCode: siehe `llm-optimierungen/docs/LLM_SETUP_AUDIT_KONTEXT_OPENWEBUI_PARALLEL.md`.
 
 ---
 
